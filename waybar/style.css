@@ -170,7 +170,7 @@ window#waybar.hidden {
   border-bottom-left-radius: 15px;
 }
 
-#tray > .needs-attention {
+#tray>.needs-attention {
   -gtk-icon-effect: highlight;
   background-color: #eb4d4b;
 }
