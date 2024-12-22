@@ -1,2 +1,4 @@
--- bootstrap lazy.nvim, LazyVim and your plugins
-require("config.lazy")
+require 'options.init'
+require 'autocmd.init'
+require 'lazy.init'
+require 'keybinds.init'
